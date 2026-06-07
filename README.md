@@ -1,4 +1,4 @@
-# Secure Infrastructure Home Lab
+# Secure Infrastructure Lab 
 
 ## Overview
 
